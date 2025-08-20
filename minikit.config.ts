@@ -7,9 +7,11 @@ const ROOT_URL = process.env.NEXT_PUBLIC_URL || process.env.VERCEL_URL;
  */
 export const minikitConfig = {
   accountAssociation: {
-    header: "",
-    payload: "",
-    signature: "",
+    header:
+      "eyJmaWQiOjYxNjIsInR5cGUiOiJhdXRoIiwia2V5IjoiMHg1MmE0NTdCZGU1NGZERWFGNzIxOTlBQTZhNjJENUMwMjdiQzhDYmQ4In0",
+    payload: "eyJkb21haW4iOiJtaW5pa2l0LWFscGhhLXRlc3QudmVyY2VsLmFwcCJ9",
+    signature:
+      "2NPoWx8fIBWtKhU5d90V1vRoCr3Oj8xsVPbXXu0Sl9B9s4xfP0FkGVDG8GVcK83mNqEqUGy7fmu0mjxMsKSGERs=",
   },
   frame: {
     version: "1",
